@@ -34,7 +34,7 @@ A fast learning **Cybersecurity Analyst** specializing in security monitoring, t
 
 ## Skills Validation & Active Labs
 
-> 💡 *While my project portfolios are currently in development, I am consistently applying my skills through hands-on lab environments:*
+> 💡 *Check my Medium profile for blue-team lab write-ups.*
 
 | Learning Engine / Focus | Core Tools & Concepts | Practical Skills Validated |
 | :--- | :--- | :--- |
