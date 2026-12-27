@@ -1,79 +1,70 @@
-# Hey there, I'm Nagib! 
+# Hey there, I'm Nagib!
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Role-Entry--Level%20SOC%20%2F%20Security%20Analyst-blue?style=for-the-badge&logo=shield" alt="Role Badge"/>
-  <img src="https://img.shields.io/badge/Focus-Incident%20Response%20%26%20Threat%20Hunting-red?style=for-the-badge" alt="Focus Badge"/>
+  <img src="https://shieldcn.dev/badge/Role-SOC%20Analyst%20(Tier%201)-blue.svg?size=lg&logo=false" alt="Role"/>
+  <img src="https://shieldcn.dev/badge/Focus-SIEM%20%7C%20IR%20%7C%20Hunting-red.svg?size=lg&logo=false" alt="Focus"/>
+  <img src="https://shieldcn.dev/badge/TryHackMe-Top%201%25-green.svg?size=lg&logo=false" alt="TryHackMe"/>
+  <img src="https://shieldcn.dev/badge/Labs-70%2B%20-purple.svg?size=lg&logo=false" alt="Labs"/>
 </p>
 
+## About Me
 
-##  About Me
+Entry-level **SOC Analyst (Tier 1)** with hands-on practice in alert triage, SIEM log analysis, packet capture inspection, and phishing investigation. Completed 100+ blue and red-team CTF labs—including TryHackMe's `SAL1` path and forensic/incident investigations—and documented findings in structured reports and Medium write-ups.
 
-A fast learning **Cybersecurity Analyst** specializing in security monitoring, threat detection, and system defensive hardening. Currently immersed in training and gaining hands-on experience by analyzing logs, solving labs, and continuously learning.
+- **Public blog:** [medium.com/@nagibsherifn](https://medium.com/@nagibsherifn)
 
----
+## Technical Skills
 
-## 🛠️ Technical Skills
+### Security Operations & Telemetry
+![SIEM](https://shieldcn.dev/badge/SIEM-Splunk%20%7C%20Elastic-blue.svg?size=sm&logo=false)
+![Endpoint](https://shieldcn.dev/badge/Endpoint-Sysmon%20%7C%20Event%20Logs.svg?size=sm&logo=false)
+![Network](https://shieldcn.dev/badge/PCAP-Wireshark%20%7C%20tcpdump%20%7C%20NetworkMiner.svg?size=sm&logo=false)
+![NIDS](https://shieldcn.dev/badge/NIDS-Snort-orange.svg?size=sm&logo=false)
+![TI](https://shieldcn.dev/badge/Threat%20Intel-VirusTotal%20%7C%20IOCs-teal.svg?size=sm&logo=false)
 
-###  Security Operations & Monitoring
-![SIEM](https://img.shields.io/badge/SIEM-Splunk%20%7C%20Elastic-0052CC?style=flat-square&logo=splunk&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Packet%20Analysis-Wireshark%20%7C%20NetworkMiner-167EBA?style=flat-square&logo=wireshark&logoColor=white)
-![IDS/IPS](https://img.shields.io/badge/NIDS%20%2F%20Detection-Snort-E24A1F?style=flat-square)
-![SOC Fundamentals](https://img.shields.io/badge/Defensive%20Security-Incident%20Response%20%7C%20Threat%20Triage-4EAA25?style=flat-square)
+### Networking & Systems
+![Networking](https://shieldcn.dev/badge/Networking-TCP%2FIP%20%7C%20DNS%20%7C%20TLS-blue.svg?size=sm&logo=false)
+![Linux](https://shieldcn.dev/badge/Linux-Ubuntu%20%7C%20Kali.svg?size=sm&logo=false)
+![Windows](https://shieldcn.dev/badge/Windows-Client%20%7C%20Server-indigo.svg?size=sm&logo=false)
+![Virt](https://shieldcn.dev/badge/Virtualization-VirtualBox%20%7C%20VMware.svg?size=sm&logo=false)
 
-###  Infrastructure & Operating Systems
-![Linux](https://img.shields.io/badge/Linux-Ubuntu%20%7C%20Kali-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20Pro%20%7C%20Server-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-TCP%20%2F%20IP%20%7C%20Routing%20%26%20Switching-00599C?style=flat-square)
+### Scripting & Web
+![Scripting](https://shieldcn.dev/badge/Scripting-Python%20%7C%20Bash%20%7C%20SQL-blue.svg?size=sm&logo=false)
+![Web](https://shieldcn.dev/badge/Web-JS%20%7C%20HTML5%20%7C%20CSS3.svg?size=sm&logo=false)
 
-###  Automation & Scripting
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/Database-SQL%20Basics-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![Web Dev](https://img.shields.io/badge/Web%20Basics-HTML5%20%7C%20CSS3%20%7C%20JS-E34F26?style=flat-square&logo=html5&logoColor=white)
+## Practical Labs & Investigations
 
----
+> Blue-team walkthroughs and IR notes are published on Medium and linked from my repositories.
 
-## Skills Validation & Active Labs
-
-> 💡 *Check my Medium profile for blue-team lab write-ups.*
-
-| Learning Engine / Focus | Core Tools & Concepts | Practical Skills Validated |
+| Focus Area | Tools & Sources | What I Built / Investigated |
 | :--- | :--- | :--- |
-| 🛡️ **TryHackMe Labs** | `Linux CLI`, `Network Protocols`, `SOC Basics`, `Splunk` | Actively analyzing defensive methodologies, log tracking, and basic incident triage frameworks. |
-| 🔍 **Packet & Network Forensic Analysis** | `Wireshark`, `NetworkMiner`, `Snort` | Extracting artifacts/files from PCAP captures, inspecting network traffic, and crafting rule-based alerts for signature detection. |
-| 🐍 **Python Security Scripting** | `Python 3`, `Data Structures`, `Automation` | Developing foundational code logic to parse text data, automate administrative OS tasks, and solve algorithmic logic problems. |
-| 🌐 **Web Infrastructure** | `HTTP/S`, `Web Architecture`, `DOM` | Utilizing web design fundamentals to understand application flows and identifying potential web application vulnerabilities. |
+| **SIEM & Host Hunting** | Elastic, Splunk, Sysmon, Windows Event Logs | Built baseline queries, traced parent-child process trees and CLI arguments for unauthorized execution, investigated auth spikes, and documented lateral movement containment. |
+| **Phishing Triage** | Headers (SPF/DKIM/DMARC), URLs, Hashes, VirusTotal | Audited raw headers for spoofing, extracted IOCs, and classified true-positive threats in SOC lab scenarios. |
+| **Network Forensics** | `tcpdump`, Wireshark, NetworkMiner, Snort | Captured and carved artifacts from PCAPs, isolated anomalous UDP/53 DNS traffic, and troubleshot routing bottlenecks. |
+| **IR Reporting & CTFs** | TryHackMe (`SAL1`, Hackerholidays, boot2root) | Authored 3 incident response/forensic reports with IOCs, root-cause hypotheses, and remediation steps across 50+ CTF/lab challenges. |
 
----
+## Certifications & Education
 
-## 🎓 Certifications & Education
+### Completed
+- **SOC Level 1 (SAL1 learning path)** — TryHackMe
+- **Cybersecurity 101** — TryHackMe
+- **SEC0** — TryHackMe
+- **CS50x: Introduction to Computer Science** — Harvard / edX
+- **Web Development Challenger Track Nanodegree** — Udacity
 
-###  Earned:
-* **Cybersecurity 101** — *TryHackMe*
-* **SEC0 (Pre-Security)** — *TryHackMe*
-* **Web Development Challenger Track Nanodegree** — *Udacity*
-* **Introduction to Programming Using Python** — *Programming Hub*
-* **CS50X: Introduction to Computer Science** — *Harvard/edX*
+### In Progress
+- **Google Cybersecurity Professional Certificate** — Google / Coursera
 
-###  In Progress:
-* **Google Cybersecurity Professional Certificate** — *Google & Coursera*
-* **CompTIA Security+** — *CompTIA*
-* **Programming and Problem Solving with Python** — *Codezilla*
+### Education
+- **B.A. in English Language and Literature** — Mansoura University, Egypt (Graduated 2026)
 
-###  Academic Background:
-* **Bachelor of Arts in English** | *Mansoura University*  
-  *Developed my English proficiency, advanced communication, analytical critical thinking, and structured documentation skills.*
-
----
-
-## 🤝 Let's Connect!
-
-If you are looking for an analytical, fast-learning, and highly disciplined junior analyst to reinforce your defensive security operations, let's connect.
+## Connect
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/nagibs" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+  <a href="https://www.linkedin.com/in/nagibs">
+    <img src="https://shieldcn.dev/badge/LinkedIn-nagibs-blue.svg?size=lg&logo=linkedin" alt="LinkedIn"/>
   </a>
   <a href="mailto:nagibsherifn@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge"/>
+    <img src="https://shieldcn.dev/badge/Email-nagibsherifn-red.svg?size=lg&variant=secondary&logo=false" alt="Email"/>
   </a>
 </p>
